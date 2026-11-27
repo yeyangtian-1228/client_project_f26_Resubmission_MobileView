@@ -1,1 +1,2 @@
-# client_project_f26_Resubmission_MobileView
+# Client_Project_Starter_Code
+Starter code for the Fall 2026 & Winter 2027 Client Project

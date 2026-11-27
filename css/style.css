@@ -1,0 +1,142 @@
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    font-weight: bold;
+    background-color: #ffcb05;
+    color: #00274c;
+    padding: 10px 15px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #24354b;
+    background-color: #edf2f5;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #00274c;
+    color: #ffffff;
+    padding: 16px;
+    border-bottom: 6px solid #ffcb05;
+}
+
+header > img {
+    width: 120px;
+    background-color: #ffffff;
+    padding: 5px;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 16px 0 0 0;
+    text-align: center;
+}
+
+h2 {
+    font-size: 26px;
+    color: #00274c;
+}
+
+h3 {
+    font-size: 20px;
+    color: #00274c;
+}
+
+a {
+    color: #00558c;
+}
+
+a:hover,
+a:focus {
+    background-color: #ffcb05;
+    color: #00274c;
+}
+
+img {
+    width: 100%;
+}
+
+nav > ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+}
+
+nav > ul > li > a {
+    display: block;
+    padding: 10px;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+nav > ul > li > a:hover,
+nav > ul > li > a:focus {
+    background-color: #ffffff;
+    color: #00274c;
+}
+
+nav > ul > li > a[aria-current="page"] {
+    background-color: #ffcb05;
+    border-color: #ffcb05;
+    color: #00274c;
+}
+
+main {
+    padding: 16px;
+}
+
+main > section,
+main > aside {
+    background-color: #ffffff;
+    border: 1px solid #cfdae3;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+main > section > article {
+    background-color: #f1f6f9;
+    border-left: 4px solid #ffcb05;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #496176;
+}
+
+.stage-grid,
+.program-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+footer {
+    padding: 24px 16px;
+    color: #ffffff;
+    background-color: #00274c;
+    border-top: 6px solid #ffcb05;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+footer > address {
+    font-style: normal;
+}
