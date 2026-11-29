@@ -73,7 +73,7 @@ img {
 
 nav > ul {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: 8px;
     padding: 0;
     list-style: none;
